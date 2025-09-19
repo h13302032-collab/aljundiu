@@ -1,0 +1,103 @@
+body {
+  font-family: "Tahoma", sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e4e9f0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  padding: 8px;
+}
+
+.input-group i {
+  color: #666;
+  margin-left: 8px;
+  margin-right: 4px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 8px;
+  background: transparent;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: #fff;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.small-btn {
+  padding:6px 10px;
+  border-radius:6px;
+  font-size:13px;
+  cursor:pointer;
+  border:none;
+}
+
+.small-btn.danger { background:#e74c3c; color:white; }
+.small-btn.warn { background:#f39c12; color:white; }
+.small-btn.info { background:#3498db; color:white; }
+
+button:hover {
+  background: #0056b3;
+}
+
+.question {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.question label {
+  display: block;
+  margin: 8px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background: #007bff;
+  color: white;
+}
